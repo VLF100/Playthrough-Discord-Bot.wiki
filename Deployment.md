@@ -1,0 +1,3 @@
+There are various ways to deploy your bot. You can use any cloud service as Amazon Web Services, Microsoft Azure, etc or set up your own server on for example a Raspberry Pi.
+
+This project is made with Heroku (a free alternative online) and all necessary files are already in the repository, so it should be as easy as cloning this repository on the specified step of this guide [Getting started with heroku and python](https://devcenter.heroku.com/articles/getting-started-with-python#set-up)
